@@ -1,5 +1,7 @@
 Welcome to the taipan wiki!
 
+Eventually With Python3, wxWidgets 3 and wxPython 3
+
 This branch currently runs on OpenSuse Leap 42.1
 Related packages
   python-2.7.12-23.1.x86_64 
